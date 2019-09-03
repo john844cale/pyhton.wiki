@@ -1,5 +1,6 @@
 # variabler
 
+
 namn = värde
     tilldelningsoperator
 
