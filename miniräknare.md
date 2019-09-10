@@ -1,7 +1,15 @@
-**Start**        +  camelCase beskrivande
-* tal 1-input        **start**
-* tal 2-input          +-*
-*  summa 1+2          Tal 1
-* print summa         Tal 2
-                      Summa
+**Start**          
+* tal 1-input        
+* tal 2-input          
+*  summa 1+2          
+* print summa         
+                      
+
 Nummer 1 + Operator + Nummer 2
+
+camelCase beskrivande
+**start**
++-*
+> Tal 1
+> Tal 2
+    = Summa
