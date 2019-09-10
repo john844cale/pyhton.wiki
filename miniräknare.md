@@ -5,11 +5,14 @@
 * print summa         
                       
 
-Nummer 1 + Operator + Nummer 2
+
 
 camelCase beskrivande
 **start**
-+-*
-> Tal 1
-> Tal 2
-    = Summa
+
+* +-*
+
+*  Tal 1
+
+*  Tal 2
+* Nummer 1 + Operator + Nummer 2 = Summa
