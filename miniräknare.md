@@ -6,7 +6,6 @@
                       
 
 
-
 camelCase beskrivande
 **start**
 
@@ -16,3 +15,10 @@ camelCase beskrivande
 
 *  Tal 2
 * Nummer 1 + Operator + Nummer 2 = Summa
+
+* run
+* random
+* import
+* try
+* except
+* if else
